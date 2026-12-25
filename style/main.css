@@ -2,17 +2,19 @@
 ====================================*/
 
 body {
+    margin: 0;
+    background-color: #253e71;
+}
+.card {
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    margin: 0;
-    background-color: #253e71;
 }
 
 .container {
-    width: 750px;
-    height: 675px;
+    width: 600px;
+    height: 525px;
     perspective: 500px;
 }
 
@@ -63,9 +65,27 @@ p {
     background: url(../img/2.png) no-repeat center/cover;
 }
 .card-back {
-    background: url(../img/3.png) no-repeat center/cover;
-}
-
-.card-back {
     transform: rotateY(180deg);
+}
+#pg1 {background: url(../img/7.png) no-repeat center/cover;}
+#pg2 {background: url(../img/8.png) no-repeat center/cover;}
+#pg3 {background: url(../img/9.png) no-repeat center/cover;}
+#pg4 {background: url(../img/10.png) no-repeat center/cover;}
+#pg5 {background: url(../img/11.png) no-repeat center/cover;}
+#pg6 {background: url(../img/12.png) no-repeat center/cover;}
+
+
+/* 397 249 */
+.button {
+    aspect-ratio: 3/2;
+    max-width: 15%; height: auto;
+}
+nav {
+    height: 55px;
+    padding: 2%;
+    vertical-align: middle;
+}
+nav a{
+    padding: 2%;
+    vertical-align: right;
 }
